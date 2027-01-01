@@ -28,6 +28,8 @@ Retail and supermarket operations rely on understanding repeat customer behavior
 
 
 Executive Loyalty & Store KPI Dashboard
+![Retail Loyalty Dashboard Preview](assets/dashboard_preview.png)
+
 
 Provides a single-page executive overview with top-line KPI cards, regional sales/profit comparisons, loyalty tier revenue breakdown, monthly sales trends, category performance, and interactive multi-chart Slicers.
 
