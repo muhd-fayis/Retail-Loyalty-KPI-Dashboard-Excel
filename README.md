@@ -99,7 +99,9 @@ Retail-Loyalty-KPI-Dashboard-Excel/
 ├── presentation/
 │   └── Retail_Loyalty_Presentation.pdf
 │
+├── LICENSE
 └── README.md
+
 ```
 
 
