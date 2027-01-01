@@ -6,14 +6,23 @@ An interactive Retail Sales & Customer Loyalty KPI Dashboard developed in Micros
 📑 Table of Contents
 
 • Project Overview
+
 • Dashboard Preview
+
 • Project Objectives
+
 • Dataset &amp; Documentation
+
 • Feature Engineering &amp; Excel Formulas
+
 • Dashboard Components
+
 • Tools and Technologies
+
 • Repository Structure
+
 • Key Insights &amp; Learnings
+
 • Author
 
 🚀 Project Overview
@@ -70,10 +79,29 @@ Calculated columns were engineered on the Raw_POS_Data sheet to model customer l
 • Gamma – Executive presentation deck design.
 • Kaggle – Retail POS dataset source.
 
-📁 Repository Structure
+## 📁 Repository Structure
+```text
+Retail-Loyalty-KPI-Dashboard-Excel/
+│
+├── assets/
+│   └── dashboard_preview.png
+│
+├── dashboard/
+│   └── Retail_Loyalty_KPI-Dashboard.xlsx
+│
+├── data/
+│   └── Sample - Superstore.csv
+│
+├── documentation/
+│   ├── Data_Cleaning.md
+│   └── KPI_Definitions.md
+│
+├── presentation/
+│   └── Retail_Loyalty_Presentation.pdf
+│
+└── README.md
+```
 
-Show Code
-Download diagram SVG
 
 💡 Key Insights & Learnings
 
@@ -85,5 +113,5 @@ Download diagram SVG
 
 Muhammed Fayis K
 M.Sc. Statistics | Data Analyst | CRM & Retail Analytics Enthusiast
-• GitHub: muhd-fayis
-• LinkedIn: linkedin.com
+• GitHub: github.com/muhd-fayis
+• LinkedIn:  linkedin.com/in/muhammed-fayisk
