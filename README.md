@@ -106,12 +106,16 @@ Retail-Loyalty-KPI-Dashboard-Excel/
 💡 Key Insights & Learnings
 
 • VIP Revenue Concentration: Gold Loyalty customers (lifetime spend ≥ $3,000) generate 66.1% of total revenue, demonstrating the critical value of retention programs for top-tier shoppers.
+
 • Regional Margin Optimization: While West leads total revenue and profit, Central exhibits the lowest profit margin (~7.9%), highlighting opportunities for promotional and discount review.
+
 • Seasonal Demand Peaks: Sales consistently peak during Q4 (September–December) each year, providing clear timing for targeted bonus-point campaigns.
 
 👨‍💻 Author
 
 Muhammed Fayis K
 M.Sc. Statistics | Data Analyst | CRM & Retail Analytics Enthusiast
+
 • GitHub: github.com/muhd-fayis
+
 • LinkedIn:  linkedin.com/in/muhammed-fayisk
